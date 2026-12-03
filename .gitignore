@@ -19,3 +19,15 @@ Thumbs.db
 
 # Cache local do Roblox API Dump (baixado por URL fixada por SHA, nunca committado)
 .cache/
+node_modules/
+__pycache__/
+.venv/
+venv/
+*.log
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+.ROBLOSECURITY*
+*cookie*
